@@ -1,0 +1,10 @@
+﻿time_s,flight_stage,height_display,distance_display,DS_display,VS_display,battery_percent,GPS_status,video_time,observation
+0.00,Takeoff,0.1 m,2.6 m,0.4 m/s,0.0 m/s,100%,Ready and Locked,00:00.00,Crosswind is present when the drone leaves the ground.
+10.00,Climb,3.5 m,10.8 m,3.9 m/s,+0.34 m/s,100%,Ready and Locked,00:10.00,Slow climb with early sideways drift.
+20.00,Hover correction,3.9 m,16.7 m,5.7 m/s,0.0 m/s,100%,Ready and Locked,00:20.00,Pilot pauses the climb to correct the drone position.
+30.00,Climb,8.3 m,24.1 m,7.5 m/s,+0.44 m/s,100%,Ready and Locked,00:30.00,Climb resumes while the crosswind continues.
+40.00,Hover turnaround,9.2 m,30.4 m,8.7 m/s,0.0 m/s,100%,Ready and Locked,00:40.00,Maximum altitude is lower but horizontal distance is high.
+50.00,Descend,6.5 m,27.8 m,7.9 m/s,-0.27 m/s,100%,Ready and Locked,00:50.00,Wind causes a slow and uneven descent.
+60.00,Hover correction,6.0 m,33.6 m,9.2 m/s,-0.05 m/s,100%,Ready and Locked,01:00.00,A second correction increases horizontal distance.
+70.00,Descend,2.6 m,18.9 m,5.9 m/s,-0.34 m/s,100%,Ready and Locked,01:10.00,Drone descends while returning toward the landing area.
+80.00,Landing,0.1 m,4.8 m,0.7 m/s,-0.25 m/s,100%,Ready and Locked,01:20.00,Safe landing with a noticeable offset caused by wind.

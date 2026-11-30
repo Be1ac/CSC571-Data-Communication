@@ -1,0 +1,10 @@
+﻿time_s,flight_stage,height_display,distance_display,DS_display,VS_display,battery_percent,GPS_status,video_time,observation
+0.00,Takeoff,0.1 m,2.1 m,0.2 m/s,0.0 m/s,50%,Ready and Locked,00:00.00,Drone begins near ground level
+10.00,Climb,6.4 m,10.5 m,4.0 m/s,+0.63 m/s,50%,Ready and Locked,00:10.00,Drone gains altitude; no major drift observed
+20.00,Hover/turnaround,12.7 m,23.8 m,7.8 m/s,0.0 m/s,50%,Ready and Locked,00:20.00,Drone reaches the first maximum altitude
+30.00,Descend,6.4 m,12.0 m,4.2 m/s,−0.63 m/s,50%,Ready and Locked,00:30.00,Controlled descent toward the starting height
+40.00,Hover/turnaround,0.1 m,2.1 m,0.2 m/s,0.0 m/s,50%,Ready and Locked,00:40.00,Drone reaches the lowest point before climbing again
+50.00,Climb,6.4 m,11.8 m,4.1 m/s,+0.63 m/s,50%,Ready and Locked,00:50.00,Second climb begins
+60.00,Hover/turnaround,12.7 m,23.8 m,7.8 m/s,0.0 m/s,50%,Ready and Locked,01:00.00,Drone reaches the second maximum altitude
+70.00,Descend,5.8 m,10.5 m,3.8 m/s,−0.69 m/s,50%,Ready and Locked,01:10.00,Final controlled descent
+72.39,Landing,0.1 m,2.1 m,0.2 m/s,−0.20 m/s,50%,Ready and Locked,01:12.39,Drone reaches the ground and completes the flight

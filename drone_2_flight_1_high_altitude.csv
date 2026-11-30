@@ -1,0 +1,10 @@
+﻿time_s,flight_stage,height_display,distance_display,DS_display,VS_display,battery_percent,GPS_status,video_time,observation
+0.00,Takeoff,0.2 m,1.8 m,0.3 m/s,0.0 m/s,100%,Ready and Locked,00:00.00,Drone begins a high-altitude test near the launch point.
+10.00,Climb,4.8 m,8.6 m,3.1 m/s,+0.46 m/s,100%,Ready and Locked,00:10.00,Steady climb toward the higher target altitude.
+20.00,Climb,9.9 m,18.4 m,6.4 m/s,+0.51 m/s,100%,Ready and Locked,00:20.00,Drone continues climbing instead of turning around.
+30.00,Climb,15.6 m,29.7 m,9.0 m/s,+0.57 m/s,100%,Ready and Locked,00:30.00,Final climb segment approaches the planned maximum.
+40.00,Hover,18.4 m,35.9 m,9.8 m/s,0.0 m/s,100%,Ready and Locked,00:40.00,Highest point; drone holds one extended hover.
+50.00,Descend,14.0 m,28.2 m,7.6 m/s,-0.44 m/s,100%,Ready and Locked,00:50.00,Gradual descent begins after the extended hover.
+60.00,Descend,8.2 m,17.0 m,5.3 m/s,-0.58 m/s,100%,Ready and Locked,01:00.00,Descent rate increases as the drone returns toward launch.
+70.00,Descend,3.4 m,7.1 m,2.5 m/s,-0.48 m/s,100%,Ready and Locked,01:10.00,Final approach remains aligned with the launch area.
+80.00,Landing,0.2 m,2.0 m,0.3 m/s,-0.32 m/s,100%,Ready and Locked,01:20.00,Drone lands after one long climb hover and descent cycle.
