@@ -29,3 +29,10 @@ This 12-week senior engineering project explores physical-layer digital signal g
 * All breadboard circuits were inspected prior to Raspberry Pi connection to ensure strict $\le 3.3\text{ V}$ GPIO compliance.
 * Signal generator outputs were verified on the oscilloscope prior to breadboard connection.
 * All drone flights were operated strictly by the instructor or designated pilot in command with a visual observer, maintaining `Ready and Locked` GPS status and keeping all breadboard/Pi hardware off the aircraft.
+
+---
+
+## Files in Repository
+* **LED.py:** The python code file that holds the program that allows the light to blink for the breadboard, raspberry pi circuit.
+* **Drone Flight Comparison Graph.png:** This file holds the graph that compares height v time for each drone flight path
+* **
