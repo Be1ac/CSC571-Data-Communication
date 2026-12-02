@@ -36,3 +36,29 @@ This 12-week senior engineering project explores physical-layer digital signal g
 * **LED.py:** The python code file that holds the program that allows the light to blink for the breadboard, raspberry pi circuit.
 * **Drone Flight Comparison Graph.png:** This file holds the graph that compares height v time for each drone flight path
 * **
+
+### How to Run the Blinking LED Script
+
+1. **Check Your Hardware Connections**
+   * Connect the longer leg (positive/anode) of the LED through a resistor (220Ω–330Ω) to **GPIO 18** (physical **Pin 12**).
+   * Connect the shorter leg (negative/cathode) to a **Ground (GND)** pin on the Raspberry Pi (such as physical **Pin 6** or **Pin 14**).
+
+2. **Open the Terminal**
+   * On your Raspberry Pi desktop, click the **Terminal** icon in the top taskbar or press `Ctrl + Alt + T`.
+
+3. **Navigate to the File's Folder**
+   * Use the `cd` command to move to the directory where `LED.py` is saved (for example, if it is on the Desktop):
+     ```bash
+     cd ~/Desktop
+     ```
+   * *(Optional)* Run `ls` to confirm `LED.py` is in that folder.
+
+4. **Run the Script**
+   * Execute the code using Python 3:
+     ```bash
+     python3 LED.py
+     ```
+   * The LED will turn on for 1 second, turn off for 2 seconds, and repeat continuously.
+
+5. **Stop the Program**
+   * Click inside the Terminal window and press **`Ctrl + C`** to exit the loop and stop the script.
